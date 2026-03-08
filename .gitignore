@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.pyc
+test_output.json
